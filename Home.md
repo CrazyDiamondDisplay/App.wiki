@@ -67,3 +67,6 @@ String encodedImage = Base64.encodeToString(byteArray, Base64.NO_WRAP);
 
 MainActivity.clientApp.send("{\"type\": \"img\", \"image\": \""+encodedImage+"\", \"ext\": \"jpg\"}");
 ```
+
+# clientApp
+Per últim, tenim aquest arxiu el qual gestiona la comunicació amb el server. El qual estructura els JSON amb els missatges o imatges, també gestiona si el servidor li ha verificat l'usuari i li dona accés a l'aplicació.
